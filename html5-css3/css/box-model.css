@@ -1,0 +1,35 @@
+/*
+selector universal
+*/
+*{
+   background-color: black;/* color de fondo */
+   color: white;
+}
+/* selecto de etiqueta */
+h2{
+   color: tomato;
+}
+/* selector de clases */
+.box01{
+   background-color: aqua;
+   width: 430px;
+   height: 620px;
+   margin: 20px;
+   border: 5px solid #8d3131;
+   padding: 120px;
+   
+}
+.box02 {
+   background-color:cornflowerblue;
+   width: 230px;
+   height: 180px;
+}
+p{
+   color: crimson;
+   font-weight: bold;
+   font-style: italic;
+   text-decoration: underline;
+   letter-spacing: 3px;
+   word-spacing: 10px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

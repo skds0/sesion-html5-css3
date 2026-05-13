@@ -1,0 +1,46 @@
+*{
+   padding: 0;
+   margin: 0;  
+   box-sizing: border-box; 
+   
+}
+body{
+   background-color: black;
+   color: white;
+}
+
+.container{
+   background-color: #523030;
+   width: 768px;
+}
+
+/* header*/
+.header {
+   background-color: #0ded3e;
+   width: 100%;
+   height: 250px;
+}
+
+.nav {
+   background-color: #5e61b1;
+   height: 50px;
+   display: inline-block;
+}
+/* start main*/
+.main{
+   background-color: #e0cf49;
+   width: 100%;
+   height: 650px;
+}
+.izquierda{
+   background-color: #fff;
+   width: 200px;
+   height: 200px;
+   float: left;
+}
+.derecha {
+   background-color: #e613ca;
+   width: 200px;
+   height: 200px;
+   float: right;
+}

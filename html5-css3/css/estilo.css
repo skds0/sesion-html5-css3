@@ -1,0 +1,20 @@
+body{
+   background-color: black;
+   color: white;
+}
+h1{
+   color: chartreuse;
+}
+p{
+   color: brown;
+}
+div{
+   background-color: azure;
+   width: 250px;
+   height: 300px;
+}
+table{
+   color: black;
+   border: solid #e62323;
+   width: 150px;
+}
